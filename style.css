@@ -777,3 +777,17 @@ a {
     flex: 1 1 auto;
   }
 }
+html {
+  scroll-padding-top: 5rem;
+}
+.hero.section {
+  padding-bottom: 1.5rem;
+}
+
+.hero-inner {
+  padding-bottom: 1rem;
+}
+
+.what-i-do.section {
+  padding-top: 1.5rem;
+}
